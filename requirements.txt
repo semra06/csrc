@@ -1,0 +1,7 @@
+pandas
+python-dotenv
+sqlmodel
+psycopg2-binary
+langchain
+langchain-google-genai
+pydantic
